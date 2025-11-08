@@ -1,0 +1,125 @@
+# helpdesk_faq.txt
+# Bộ câu hỏi & trả lời mẫu dành cho chatbot IT Helpdesk
+# Cập nhật: 2025-11-01
+
+--------------------------------------
+Q1: Làm sao để kết nối Wi-Fi nội bộ “FPT-Office”?
+A1: Bạn bật Wi-Fi trên laptop, chọn mạng “FPT-Office”, sau đó đăng nhập bằng tài khoản công ty (dạng: ten.nhanvien@fpt.com). Nếu không kết nối được, thử “Forget network” rồi kết nối lại.
+
+--------------------------------------
+Q2: Máy em không nhận mạng LAN, phải làm sao?
+A2: Kiểm tra xem đèn ở cổng LAN có sáng không. Nếu không, thử đổi dây mạng hoặc cắm sang cổng khác. Nếu vẫn lỗi, gửi ticket Helpdesk để IT kiểm tra cổng mạng.
+
+--------------------------------------
+Q3: Làm sao reset lại modem văn phòng?
+A3: Việc reset modem chỉ do IT phụ trách. Bạn vui lòng gửi ticket hoặc gọi nội bộ IT tầng để được hỗ trợ trực tiếp.
+
+--------------------------------------
+Q4: Em quên mật khẩu Wi-Fi công ty, có thể xin lại không?
+A4: Vui lòng truy cập trang nội bộ hoặc liên hệ IT qua ticket để nhận lại thông tin Wi-Fi. Không nên chia sẻ mật khẩu Wi-Fi ra ngoài công ty.
+
+--------------------------------------
+Q5: Laptop em bị chậm, có thể nhờ IT kiểm tra không?
+A5: Có thể. Bạn gửi ticket với tiêu đề “Kiểm tra hiệu năng máy tính”, kèm model máy và mô tả tình trạng. IT sẽ hỗ trợ kiểm tra và tối ưu hệ thống.
+
+--------------------------------------
+Q6: Máy in ở tầng 3 không hoạt động, báo “Offline” thì xử lý sao?
+A6: Kiểm tra lại cáp kết nối máy in hoặc khởi động lại thiết bị. Nếu vẫn báo lỗi, gửi ticket để IT reset máy in qua hệ thống quản lý.
+
+--------------------------------------
+Q7: Em quên mật khẩu đăng nhập Windows, nhờ reset giúp ạ.
+A7: Gửi ticket đến IT Helpdesk, chọn loại yêu cầu “Reset mật khẩu Windows”. Bộ phận IT sẽ xác minh tài khoản và đặt lại cho bạn.
+
+--------------------------------------
+Q8: Làm sao đổi mật khẩu tài khoản công ty (AD)?
+A8: Nhấn Ctrl + Alt + Del → chọn “Change a password”. Hoặc đăng nhập VPN và truy cập portal nội bộ để đổi mật khẩu an toàn.
+
+--------------------------------------
+Q9: Em không truy cập được email Outlook, báo “Password expired”.
+A9: Đăng nhập lại bằng mật khẩu mới (nếu đã đổi). Nếu chưa, hãy đổi mật khẩu tài khoản công ty (AD) và thử lại Outlook sau 5 phút.
+
+--------------------------------------
+Q10: Bị khóa tài khoản sau 3 lần nhập sai mật khẩu thì xử lý thế nào?
+A10: Tài khoản sẽ tự mở sau 15 phút. Nếu cần gấp, gửi ticket để IT mở khóa sớm.
+
+--------------------------------------
+Q11: Có được chia sẻ tài khoản VPN cho đồng nghiệp không?
+A11: Không. Mỗi tài khoản VPN là cá nhân. Việc chia sẻ là vi phạm chính sách bảo mật công ty.
+
+--------------------------------------
+Q12: Máy em báo cảnh báo bảo mật từ phần mềm diệt virus — có nên bỏ qua không?
+A12: Không nên. Hãy chụp màn hình cảnh báo và gửi ticket cho IT để kiểm tra xem có phải cảnh báo thật hay phần mềm giả mạo.
+
+--------------------------------------
+Q13: Làm sao để cài Microsoft Teams bản công ty?
+A13: Vào Software Center (Windows) hoặc trang nội bộ https://portal.fpt.com/software để tải Teams. Cài xong đăng nhập bằng email công ty.
+
+--------------------------------------
+Q14: Visual Studio Code có trong whitelist không?
+A14: Có. Ứng dụng này nằm trong danh sách được phép cài đặt. Bạn có thể cài qua Software Center hoặc cửa hàng chính thức.
+
+--------------------------------------
+Q15: Em muốn cài Postman để test API, cần xin quyền admin à?
+A15: Không cần, ứng dụng Postman nằm trong whitelist. Nếu bạn không cài được, gửi ticket để IT cấp quyền tạm thời 15 phút.
+
+--------------------------------------
+Q16: Không mở được Zoom trong cuộc họp, báo lỗi “Blocked by admin”.
+A16: Vui lòng gỡ Zoom cũ (tải ngoài) và cài bản Zoom công ty qua Software Center.
+
+--------------------------------------
+Q17: Ứng dụng Notion bị lỗi “Cannot sync workspace”.
+A17: Kiểm tra kết nối mạng và đăng nhập đúng tài khoản công ty. Nếu vẫn lỗi, gửi ticket để IT kiểm tra server đồng bộ.
+
+--------------------------------------
+Q18: Cách cập nhật phần mềm công ty qua Software Center?
+A18: Mở “Software Center” → chọn tab “Updates” → nhấn “Install All” để cài bản vá và cập nhật ứng dụng nội bộ.
+
+--------------------------------------
+Q19: Làm sao để cài và đăng nhập VPN công ty?
+A19: Tải phần mềm VPN qua Software Center, sau đó đăng nhập bằng tài khoản công ty. Hướng dẫn chi tiết có trên portal nội bộ mục “VPN Setup”.
+
+--------------------------------------
+Q20: Em bật VPN mà vẫn không vào được HR Portal.
+A20: Thử ngắt VPN và kết nối lại. Nếu vẫn lỗi, gửi ticket Helpdesk kèm ảnh lỗi để IT kiểm tra chứng chỉ xác thực.
+
+--------------------------------------
+Q21: Khi nào cần dùng VPN và khi nào không cần?
+A21: Chỉ cần bật VPN khi bạn làm việc ngoài văn phòng hoặc cần truy cập hệ thống nội bộ (HR Portal, Git Server, Jira...).
+
+--------------------------------------
+Q22: VPN báo lỗi “Authentication failed” là lỗi gì?
+A22: Lỗi do sai mật khẩu hoặc hết hạn chứng chỉ. Đổi mật khẩu AD hoặc gửi ticket để IT cấp lại cấu hình VPN.
+
+--------------------------------------
+Q23: Em gửi mail nội bộ bị trả lại, báo “Delivery failed”.
+A23: Kiểm tra địa chỉ người nhận có đúng định dạng không. Nếu đúng mà vẫn lỗi, gửi IT log mail để kiểm tra server.
+
+--------------------------------------
+Q24: Làm sao tạo chữ ký email chuẩn công ty?
+A24: Truy cập cổng nội bộ → mục “Email Signature Generator”. Điền thông tin cá nhân để tạo chữ ký đúng mẫu thương hiệu công ty.
+
+--------------------------------------
+Q25: Outlook không nhận mail mới, phải làm sao?
+A25: Kiểm tra kết nối Internet, sau đó chọn “Send/Receive All Folders”. Nếu vẫn lỗi, gỡ và thêm lại tài khoản email.
+
+--------------------------------------
+Q26: Làm sao gửi ticket hỗ trợ IT trên hệ thống Helpdesk?
+A26: Vào portal Helpdesk → chọn “Tạo yêu cầu mới” → điền thông tin mô tả sự cố và đính kèm hình ảnh nếu có.
+
+--------------------------------------
+Q27: Nếu cần hỗ trợ ngoài giờ hành chính thì liên hệ ai?
+A27: Gọi hotline nội bộ **7777** hoặc gửi ticket đánh dấu “Khẩn cấp” (Priority: High). IT trực đêm sẽ tiếp nhận.
+
+--------------------------------------
+Q28: Khi nào IT sẽ cấp quyền admin tạm thời?
+A28: Khi bạn cần cài đặt phần mềm trong whitelist phục vụ công việc. Quyền này thường cấp trong 15 phút và tự thu hồi.
+
+--------------------------------------
+Q29: Có quy định gì về phần mềm cấm cài (blacklist)?
+A29: Có. Danh sách bao gồm phần mềm crack, torrent, VPN lạ, và ứng dụng cá nhân như TikTok, Messenger, Zalo. Vui lòng chỉ dùng phần mềm đã được phê duyệt.
+
+--------------------------------------
+Q30: Nếu máy bị mất hoặc hư thì báo IT như thế nào?
+A30: Liên hệ trực tiếp IT Helpdesk hoặc gửi ticket “Mất thiết bị”. IT sẽ khóa tài khoản, định vị thiết bị (nếu có) và hướng dẫn báo cáo quản lý.
+
+-------------------------------------

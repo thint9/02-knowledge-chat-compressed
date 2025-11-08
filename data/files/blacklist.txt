@@ -1,0 +1,23 @@
+# blacklist.txt
+# Danh sách ứng dụng bị cấm sử dụng trong công ty
+# (Cập nhật: 2025-11-01)
+
+1. uTorrent / BitTorrent – Phần mềm chia sẻ tệp P2P, tiềm ẩn rủi ro bảo mật
+2. Internet Download Manager (IDM) crack – Phần mềm vi phạm bản quyền
+3. Keygen / Cracked Software – Bất kỳ phần mềm bẻ khóa nào
+4. TeamViewer / AnyDesk (phiên bản không được IT cấp phép) – Truy cập từ xa ngoài kiểm soát
+5. Facebook Messenger / Zalo / Telegram Desktop – Ứng dụng chat cá nhân không phục vụ công việc
+6. TikTok / Instagram / YouTube App – Giải trí, gây phân tán công việc
+7. CCleaner – Có thể xóa nhầm file hệ thống, ảnh hưởng hoạt động ứng dụng
+8. Cheat Engine – Phần mềm can thiệp tiến trình hệ thống
+9. Opera Browser / UC Browser – Không đạt chuẩn bảo mật công ty
+10. Unauthorized VPNs (Hotspot Shield, Psiphon, v.v.) – Gây rò rỉ dữ liệu mạng nội bộ
+11. Torrent Clients (Deluge, qBittorrent, v.v.) – Tải nội dung vi phạm bản quyền
+12. Pirated Games – Trò chơi không bản quyền, tiềm ẩn mã độc
+13. Third-party Screen Recorders – Ghi hình trái phép thông tin công ty
+14. USB AutoRun Tools – Tự động chạy phần mềm từ thiết bị gắn ngoài
+15. Unknown Antivirus / Fake Security Tools – Có thể xung đột hệ thống bảo mật nội bộ
+
+# Lưu ý:
+# - Cấm tuyệt đối cài đặt, sao chép hoặc sử dụng các ứng dụng trong danh sách này.
+# - Nếu cần dùng ứng dụng đặc biệt, vui lòng gửi yêu cầu phê duyệt qua bộ phận IT.

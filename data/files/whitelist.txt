@@ -1,0 +1,23 @@
+ao# whitelist.txt
+# Danh sách ứng dụng được phép sử dụng trong công ty
+# (Cập nhật: 2025-11-01)
+
+1. Microsoft Office 365 – Soạn thảo và xử lý văn bản, bảng tính, thuyết trình
+2. Microsoft Teams – Họp trực tuyến và trao đổi nội bộ
+3. Google Chrome – Trình duyệt web tiêu chuẩn
+4. Mozilla Firefox – Trình duyệt web thay thế được chấp thuận
+5. Visual Studio Code – Trình soạn thảo mã nguồn đa nền tảng
+6. JetBrains IntelliJ IDEA – IDE cho phát triển Java và các ngôn ngữ khác
+7. GitHub Desktop – Quản lý và đồng bộ mã nguồn
+8. Postman – Kiểm thử API và dịch vụ backend
+9. Docker Desktop – Môi trường container hóa cho lập trình viên
+10. Notion – Quản lý tài liệu và công việc nội bộ
+11. Zoom – Họp và hội nghị trực tuyến
+12. Slack – Giao tiếp nhóm, kênh trao đổi dự án
+13. 7-Zip – Nén và giải nén tệp tin
+14. WinSCP – Kết nối và truyền file qua SSH/SFTP
+15. Figma – Thiết kế UI/UX và cộng tác giao diện
+
+# Lưu ý:
+# - Cấm cài đặt phần mềm không rõ nguồn gốc hoặc chưa được IT phê duyệt.
+# - Danh sách này được quản lý và cập nhật bởi bộ phận IT nội bộ.

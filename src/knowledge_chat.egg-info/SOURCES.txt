@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/knowledge_chat/__init__.py
+src/knowledge_chat.egg-info/PKG-INFO
+src/knowledge_chat.egg-info/SOURCES.txt
+src/knowledge_chat.egg-info/dependency_links.txt
+src/knowledge_chat.egg-info/requires.txt
+src/knowledge_chat.egg-info/top_level.txt

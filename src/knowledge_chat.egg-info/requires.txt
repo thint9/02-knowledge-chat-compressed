@@ -1,0 +1,14 @@
+chromadb>=1.2.1
+docx2txt>=0.8
+gradio>=5.49.1
+isort>=7.0.0
+langchain>=1.0.3
+langchain-community>=0.4.1
+langchain-text-splitters>=1.0.0
+langgraph>=1.0.2
+openai>=2.6.1
+pillow>=10.0.0
+pydantic-settings>=2.11.0
+pypdf>=3.17.0
+pytesseract>=0.3.13
+watchdog>=3.0.0

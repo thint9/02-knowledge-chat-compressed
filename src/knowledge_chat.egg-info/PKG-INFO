@@ -1,0 +1,73 @@
+Metadata-Version: 2.4
+Name: knowledge-chat
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: chromadb>=1.2.1
+Requires-Dist: docx2txt>=0.8
+Requires-Dist: gradio>=5.49.1
+Requires-Dist: isort>=7.0.0
+Requires-Dist: langchain>=1.0.3
+Requires-Dist: langchain-community>=0.4.1
+Requires-Dist: langchain-text-splitters>=1.0.0
+Requires-Dist: langgraph>=1.0.2
+Requires-Dist: openai>=2.6.1
+Requires-Dist: pillow>=10.0.0
+Requires-Dist: pydantic-settings>=2.11.0
+Requires-Dist: pypdf>=3.17.0
+Requires-Dist: pytesseract>=0.3.13
+Requires-Dist: watchdog>=3.0.0
+
+# Movie Recommender System
+
+This project provides a simple **Movie Recommender System** packaged in a Docker container.
+You can build and run it easily using the commands below.
+
+---
+
+## How to Run the Application with Docker
+
+### 1. Build the Docker image
+
+```bash
+docker build -t movie-recommender:v1 .
+```
+
+This command builds a Docker image named `movie-recommender` with the tag `v1`.
+
+---
+
+### 2. Run the container
+
+```bash
+docker run -p 3000:3000 --name movie-recommender-v1 movie-recommender:v1
+```
+
+---
+
+### 3. Access the application
+
+Once the container is running, open your browser and go to:
+
+```
+http://localhost:3000
+```
+
+You should now see the Movie Recommender System interface.
+
+---
+
+## Sample Data
+
+A sample movie dataset is included in the repository at:
+
+```
+data/movies/sample_movies.csv
+```
+
+Upload this file through the application interface to test the **movie recommendation** feature.
+
+You can also replace it with your own dataset in CSV format to try different movie lists.
+
+---
